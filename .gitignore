@@ -1,0 +1,19 @@
+# Build outputs
+client/*/build/
+native/build/
+*.apk
+*.keystore
+
+# Device/vendor binaries needed by the bridge build (do not redistribute)
+client/bridge/assets/bin/vcam_writer
+client/bridge/assets/patches/*.ko
+client/bridge/assets/patches/*.so
+
+# Installer APK drop-in
+dist/*.apk
+
+# Local logs and artifacts
+artifacts/
+*.log
+*.pyc
+__pycache__/
